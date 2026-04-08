@@ -1,0 +1,18 @@
+ESP-GMF MP3 encoder component
+=============================
+
+Copyright 2026 Espressif Systems (Shanghai) CO., LTD
+
+This component's integration code (e.g. under include/ and src/, excluding
+third-party trees) is licensed under the Apache License, Version 2.0; see
+the LICENSE file in this directory.
+
+Third-party software
+--------------------
+
+The fixed-point MP3 encoder library "Shine" (under the shine/ directory) is
+not covered by the Apache License above. It is licensed under the GNU
+Library General Public License, version 2 (LGPL-2.0). See shine/COPYING
+for the full license text.
+
+SPDX-License-Identifier: Apache-2.0 AND LGPL-2.0-or-later

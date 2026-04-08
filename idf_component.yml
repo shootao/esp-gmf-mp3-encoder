@@ -1,0 +1,5 @@
+## ESP-GMF MP3 encoder (Shine fixed-point MP3 encoder)
+version: "0.1.0"
+description: GMF audio element for MP3 encoding using the Shine fixed-point encoder (see LICENSE and NOTICE).
+dependencies:
+  espressif/gmf_core: ">=0.6.0"

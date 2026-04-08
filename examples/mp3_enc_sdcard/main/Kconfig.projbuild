@@ -1,0 +1,27 @@
+menu "MP3 SD card example"
+
+    config EXAMPLE_FORMAT_IF_MOUNT_FAILED
+        bool "Format the card if mount failed"
+        default n
+
+    config EXAMPLE_PIN_MOSI
+        int "MOSI GPIO number"
+        default 4 if IDF_TARGET_ESP32S3
+        default 4
+
+    config EXAMPLE_PIN_MISO
+        int "MISO GPIO number"
+        default 5 if IDF_TARGET_ESP32S3
+        default 5
+
+    config EXAMPLE_PIN_CLK
+        int "CLK GPIO number"
+        default 2 if IDF_TARGET_ESP32S3
+        default 2
+
+    config EXAMPLE_PIN_CS
+        int "CS GPIO number"
+        default 8 if IDF_TARGET_ESP32S3
+        default 8
+
+endmenu

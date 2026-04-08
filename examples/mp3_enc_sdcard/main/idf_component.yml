@@ -1,0 +1,4 @@
+dependencies:
+  espressif/gmf_core: ^0.8
+  espressif/gmf_io: ^0.8
+  espressif/esp32_s3_korvo_2: ^5.0.0
